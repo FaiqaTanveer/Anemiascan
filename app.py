@@ -11,8 +11,8 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 from cnn_utils import GradCAM, build_model, eval_tf, overlay_cam
 
-MODEL_PATH = "outputs/anemiascan_model.pt"
-YOLO_PATH = "outputs/yolo_best.pt"
+MODEL_PATH = "anemiascan_model.pt"
+YOLO_PATH = "yolo_best.pt"
 
 st.set_page_config(page_title="AnemiaScan", page_icon="🩸", layout="wide")
 st.markdown("""
